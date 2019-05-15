@@ -24,3 +24,10 @@
 font-family: 'Noto Sans JP', 'Arial',YuGothic,'Yu Gothic','Hiragino Kaku Gothic ProN','ヒラギノ角ゴ ProN W3','メイリオ', Meiryo,'ＭＳ ゴシック',sans-serif;
 font-family: 'Ubuntu Mono', Consolas, 'Courier New', monospace;
 ```
+
+# 配色
+バックグラウンド: #f5f5f5
+テキストカラー: #424242
+リンクカラー: #1e88e5
+メインカラー: #00897b
+アクセントカラー: #ec407a
