@@ -8,8 +8,8 @@
 - [webpack@4.31.0](https://github.com/webpack/webpack)
 
 ## markdown表示
-- [react-markdown](https://github.com/rexxars/react-markdown)
-- [remark-react](https://github.com/remarkjs/remark-react)
+- [react-markdown@4.0.8](https://github.com/rexxars/react-markdown)
+- [remark-react@5.0.1](https://github.com/remarkjs/remark-react)
 # フォント
 ## Google fonts
 - [Noto Sans JP](https://fonts.google.com/specimen/Noto+Sans+JP)
