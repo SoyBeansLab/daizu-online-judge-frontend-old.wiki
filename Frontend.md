@@ -1,6 +1,7 @@
 # モジュール
 ## UI
 - [Material-UI@3.9.3](https://github.com/mui-org/material-ui)
+- [react-slick@0.24.0](https://github.com/akiran/react-slick) // スライドショー
 ## SPA構成にするために必要なもの
 - [React-Router@5.0.0](https://github.com/ReactTraining/react-router)
 - [Redux@4.0.1](https://github.com/reduxjs/redux)
