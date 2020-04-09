@@ -1,1 +1,0 @@
-`requests.js`に書いた！ｗ
